@@ -1,0 +1,19 @@
+# --- Core Application (UI) ---
+streamlit>=1.32.0
+
+# --- Agent Orchestration & Logic ---
+langgraph>=0.0.26
+langchain>=0.1.12
+langchain-core>=0.1.30
+
+# --- AI Model (Gemini) ---
+google-generativeai>=0.4.1
+
+# --- Tools & Integrations ---
+gitpython>=3.1.42  # For Git operations (clone, commit, push)
+python-dotenv>=1.0.1  # For loading .env variables locally
+
+# --- Utilities ---
+# Pandas is often required by Streamlit for data display 
+# and useful if parsing notebook dataframes
+pandas>=2.2.0
